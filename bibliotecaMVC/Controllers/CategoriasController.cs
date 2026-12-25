@@ -6,6 +6,7 @@ using Microsoft.Data.SqlClient;
 
 namespace bibliotecaMVC.Controllers
 {
+    [Authorize(Roles = Roles.GestionLibros)]
     public class CategoriasController : Controller
     {
         private readonly ICategoriaService _categoriaService;
