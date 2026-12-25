@@ -1,3 +1,4 @@
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using bibliotecaMVC.Models;
 using bibliotecaMVC.Services;
