@@ -1,9 +1,11 @@
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using bibliotecaMVC.Models;
 using bibliotecaMVC.Services;
 
 namespace bibliotecaMVC.Controllers
 {
+    [Authorize(Roles = Roles.GestionLibros)]
     public class AutoresController : Controller
     {
         private readonly IAutorService _autorService;
