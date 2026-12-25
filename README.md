@@ -21,12 +21,13 @@ Fue el proyecto del ciclo en Programación Web II (UEES) y creció por etapas. P
 - Reportes de libros en PDF y Excel, con filtros por autor y categoría.
 - Pruebas del modelo, el servicio y el controlador de libros.
 
-## Permisos en el módulo de libros
+## Permisos
 
 | Acción | Admin | Bibliotecario | Usuario |
 | --- | --- | --- | --- |
 | Consultar libros y reportes | Sí | Sí | Sí |
-| Agregar, editar y eliminar | Sí | Sí | No |
+| Agregar, editar y eliminar libros | Sí | Sí | No |
+| Administrar autores y categorías | Sí | Sí | No |
 
 ## Tecnologías
 
