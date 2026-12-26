@@ -12,7 +12,13 @@ Fue el proyecto del ciclo en Programación Web II (UEES) y creció por etapas. P
 
 ## Capturas
 
-<!-- Agregar aquí: listado de libros, detalle y reportes -->
+**Catálogo de libros**
+
+![Catálogo de libros](docs/capturas/libros.png)
+
+**Reportes con filtros por autor y categoría**
+
+![Reportes con filtros por autor y categoría](docs/capturas/reportes.png)
 
 ## Qué incluye
 
@@ -82,3 +88,7 @@ Desde la carpeta raíz del repositorio:
 ```bash
 dotnet test bibliotecaMVC.Tests
 ```
+
+## Pendiente
+
+Los módulos de Préstamos y Usuarios aparecen en el menú, pero todavía no tienen funciones.
